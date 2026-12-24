@@ -1,4 +1,4 @@
-[# Notes
+# Notes
 
 Simple, private notes and checklists for Android.
 
