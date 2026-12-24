@@ -1,4 +1,4 @@
-# Notes
+[# Notes
 
 Simple, private notes and checklists for Android.
 
@@ -50,3 +50,4 @@ Notes gives you a clean page to write on, with folders, colours and textured pap
 Support: [inteskoft@proton.me](mailto:inteskoft@proton.me)
 
 © 2026 Inteskoft Solutions. All rights reserved.
+](https://github.com/intekstore/notes/releases/tag/v1.0)
