@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notes: simple, private notes for Android</title><meta name="description" content="Offline notes and checklists with folders, colours and paper styles. Download the APK.">
+<link rel="icon" href="images/icon.png"><style>
+:root{--bg:#fef7ff;--fg:#1d1b20;--mut:#57535e;--card:#f0e9f5;--p:#6750a4;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#141218;--fg:#e6e0e9;--mut:#b9b3c0;--card:#211f26;--p:#b9a4ee}}
+*{box-sizing:border-box;margin:0}body{font:17px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--fg)}img{max-width:100%;display:block}
+header{background:linear-gradient(160deg,#6750a4,#2d1b69);color:#fff;padding:56px 20px;text-align:center}header img{margin:0 auto 12px;border-radius:22px;width:96px}h1{font-size:3rem;line-height:1.2}
+.btn{display:inline-block;margin:20px 6px 0;padding:14px 28px;border-radius:30px;background:#fff;color:#2d1b69;font-weight:700;text-decoration:none}.alt{background:none;color:#fff;border:2px solid #fff}
+section{max-width:1000px;margin:auto;padding:48px 20px}h2{margin-bottom:20px}a{color:var(--p)}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.f p,small{color:var(--mut)}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}figure{flex:0 0 230px;scroll-snap-align:start;text-align:center}figure img{border:8px solid #1d1b20;border-radius:26px;margin-bottom:8px}
+.posters{display:grid;gap:20px;justify-items:center}.posters img{border-radius:18px}#rel{background:var(--card);padding:24px;border-radius:18px}#rel ul{padding-left:20px;margin:10px 0}footer{text-align:center;padding:32px 20px;color:var(--mut)}
+</style></head><body>
+<header><img src="images/icon.png" alt="Notes icon"><h1>Notes</h1><p>Simple, private notes and checklists for Android</p>
+<a class="btn dl" href="https://github.com/intekstore/notes/releases/download/v1.0/Notes_P_com.inteskoft.notes_V_v1.0.apk">Download APK</a><a class="btn alt" href="#release">Release notes</a><p><span id="meta">Version 1.0, 15 MB, Android 8.0 or later</span></p></header>
+<section><h2>A clean page for your thoughts</h2><div class="f"><div><h3>Write freely</h3><p>Notes and checklists share one clean page that scrolls as you type.</p></div><div><h3>Stay organised</h3><p>Folders, pinned notes and search across everything.</p></div><div><h3>Make it yours</h3><p>Note colours, six paper styles, light and dark themes.</p></div><div><h3>Keep it private</h3><p>Works offline, with no ads, tracking or sign-in.</p></div><div><h3>Take it with you</h3><p>Export as PDF or image, back up and restore with JSON.</p></div></div></section>
+<section><h2>Screenshots</h2><div class="shots"><figure><img src="images/home.jpg" alt="All notes screen" loading="lazy">All notes</figure><figure><img src="images/writing.jpg" alt="Writing screen" loading="lazy">Writing</figure><figure><img src="images/checklist.jpg" alt="Checklist screen" loading="lazy">Checklist</figure><figure><img src="images/paper.jpg" alt="Colour and paper screen" loading="lazy">Colour and paper</figure><figure><img src="images/folders.jpg" alt="Folders screen" loading="lazy">Folders</figure><figure><img src="images/dark.jpg" alt="Dark theme screen" loading="lazy">Dark theme</figure></div><small>Preview illustrations with sample notes.</small></section>
+<section class="posters"><img src="images/banner.jpg" alt="Notes banner" loading="lazy"><img src="images/poster.jpg" alt="Notes poster" width="420" loading="lazy"></section>
+<section id="release"><h2>Release notes</h2><div id="rel"><h3>Notes V1.0 (Initial Release)</h3><ul><li>The page scrolls as you type, keeping your line above the keyboard</li><li>Folders to group your notes</li><li>Paper backgrounds: Ruled, Grid, Dots, Linen and Grain (or Plain)</li><li>Cleaner writing page, with colours and paper in the palette menu</li><li>Writing animations: ink sparks, bouncing checkboxes and a word count</li><li>Press Next on the keyboard to add a checklist item</li></ul></div><p><a href="https://github.com/intekstore/notes/releases">All releases on GitHub</a></p>
+<p>To install, open the downloaded APK and allow installs from your browser if Android asks.</p></section>
+<footer>Developed by Palani, Inteskoft Solutions<br><a href="mailto:inteskoft@proton.me">inteskoft@proton.me</a> | <a href="https://github.com/intekstore/notes">GitHub</a></footer>
+<script>
+fetch("https://api.github.com/repos/intekstore/notes/releases/latest").then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+const apk=d.assets.find(a=>a.name.endsWith(".apk"));
+if(apk){document.querySelector(".dl").href=apk.browser_download_url;
+document.getElementById("meta").textContent=`Release ${d.tag_name}, ${Math.round(apk.size/1048576)} MB, Android 8.0 or later`}
+const box=document.getElementById("rel"),add=(t,s)=>{const e=document.createElement(t);e.textContent=s;box.append(e)};
+box.textContent="";add("h3",d.name||d.tag_name);
+(d.body||"").split("\n").map(l=>l.trim()).filter(l=>l&&!l.startsWith("```")).forEach(l=>{
+if(/^#+ /.test(l))add("h4",l.replace(/^#+ /,""));else add("p",l.replace(/^[-*] /,"• "))})
+}).catch(()=>{});
+</script></body></html>
