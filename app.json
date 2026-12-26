@@ -1,0 +1,65 @@
+{
+ "name": "Notes",
+ "category": "Productivity",
+ "tagline": "Simple, private notes and checklists for Android.",
+ "icon": "images/icon.png",
+ "features": [
+  [
+   "Write freely",
+   "Notes and checklists share one page."
+  ],
+  [
+   "Stay organised",
+   "Folders, pinned notes and search."
+  ],
+  [
+   "Make it yours",
+   "Note colours, six paper styles, light and dark."
+  ],
+  [
+   "Take it with you",
+   "Export as PDF or image, back up with JSON."
+  ]
+ ],
+ "shots": [
+  [
+   "images/home.jpg",
+   "All notes"
+  ],
+  [
+   "images/writing.jpg",
+   "Writing"
+  ],
+  [
+   "images/checklist.jpg",
+   "Checklist"
+  ],
+  [
+   "images/paper.jpg",
+   "Colour and paper"
+  ],
+  [
+   "images/folders.jpg",
+   "Folders"
+  ],
+  [
+   "images/dark.jpg",
+   "Dark theme"
+  ]
+ ],
+ "shotsNote": "Preview illustrations with sample notes.",
+ "privacy": [
+  [
+   "What we collect",
+   "Nothing. The app has no internet permission, ads, analytics or sign-in."
+  ],
+  [
+   "Where your notes are",
+   "On your device. Exports go to the location you choose."
+  ],
+  [
+   "Android backup",
+   "Android’s own system backup may include app data."
+  ]
+ ]
+}
