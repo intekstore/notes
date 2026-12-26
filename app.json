@@ -6,19 +6,23 @@
  "features": [
   [
    "Write freely",
-   "Notes and checklists share one page."
+   "Notes and checklists share one page.",
+   "pen"
   ],
   [
    "Stay organised",
-   "Folders, pinned notes and search."
+   "Folders, pinned notes and search.",
+   "folder-open"
   ],
   [
    "Make it yours",
-   "Note colours, six paper styles, light and dark."
+   "Note colours, six paper styles, light and dark.",
+   "palette"
   ],
   [
    "Take it with you",
-   "Export as PDF or image, back up with JSON."
+   "Export as PDF or image, back up with JSON.",
+   "file-export"
   ]
  ],
  "shots": [

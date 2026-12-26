@@ -1,51 +1,42 @@
-# Notes
+<p align="center"><img src="images/icon.png" width="112" alt="Notes icon"></p>
 
-![Notes banner](images/banner.jpg)
+<h1 align="center">Notes</h1>
 
-Simple, private notes and checklists for Android.
+<p align="center">Simple, private notes and checklists for Android.</p>
 
-**[Download APK](https://github.com/intekstore/notes/releases/download/v1.0/Notes_P_com.inteskoft.notes_V_v1.0.apk)** | [Website](https://intekstore.github.io/notes/) | [All releases](https://github.com/intekstore/notes/releases)
+<p align="center"><a href="https://intekstore.github.io/notes/#download"><b>Download</b></a> · <a href="https://intekstore.github.io/notes/privacy.html">Privacy policy</a> · <a href="https://intekstore.github.io/notes/terms.html">Terms of use</a></p>
 
-## Features
+## About
 
-- **Write freely:** Notes and checklists share one clean page that scrolls as you type.
-- **Stay organised:** Folders, pinned notes and search across everything.
-- **Make it yours:** Note colours, six paper styles, light and dark themes.
-- **Keep it private:** Works offline, with no ads, tracking or sign-in.
-- **Take it with you:** Export as PDF or image, back up and restore with JSON.
+Notes gives you one clean page for quick thoughts, lists and longer writing. It works offline and there is nothing to sign up for.
 
-## Screenshots
+## Who it's for
 
-<img src="images/home.jpg" width="200" alt="All notes"> <img src="images/writing.jpg" width="200" alt="Writing"> <img src="images/checklist.jpg" width="200" alt="Checklist"> <img src="images/paper.jpg" width="200" alt="Colour and paper"> <img src="images/folders.jpg" width="200" alt="Folders"> <img src="images/dark.jpg" width="200" alt="Dark theme"> 
+Students, professionals and anyone who wants to jot things down without an account getting in the way.
 
-*Preview illustrations with sample notes.*
+## What you can do
 
-## What's in v1.0
-
-- The page scrolls as you type, keeping your line above the keyboard
-- Folders to group your notes
-- Paper backgrounds: Ruled, Grid, Dots, Linen and Grain (or Plain)
-- Cleaner writing page, with colours and paper in the palette menu
-- Writing animations: ink sparks, bouncing checkboxes and a word count
-- Press Next on the keyboard to add a checklist item
-
-## Privacy
-
-The app does not request internet permission and has no ads, analytics or sign-in. Exports go to the location you choose. Android's system backup may include app data.
+- Write notes and checklists on the same page
+- Sort them into folders, pin the important ones and search them all
+- Choose note colours, six paper styles, and a light or dark theme
+- Export a note as a PDF or an image
+- Back up and restore your notes
 
 ## App details
 
-| | |
-|---|---|
 | Version | 1.0 |
-| Platform | Android 8.0 and later |
-| Package | `com.inteskoft.notes` |
-| Built with | Kotlin, Jetpack Compose, Material 3 |
+|---|---|
+| Works on | Android 8.0 and later |
+| Internet needed | No |
 
-## Developer
+## Your privacy
 
-**Palani**, Inteskoft Solutions, [inteskoft@proton.me](mailto:inteskoft@proton.me)
+Your notes stay on your phone. There are no ads, tracking or sign-in. Android's own system backup may include app data.
 
-## License
+## Get in touch
 
-[Apache License 2.0](LICENSE)
+Questions, problems or ideas? Write to us at [inteksoft@proton.me](mailto:inteksoft@proton.me). If something isn't working, tell us your phone model, Android version and what you were doing.
+
+---
+
+Notes is an [intekstore](https://intekstore.github.io/) app. [License](LICENSE)
